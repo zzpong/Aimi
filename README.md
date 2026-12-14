@@ -37,7 +37,7 @@
 
 同一项目的三份 README：章节框架与原文节选。
 
-| 直接生成 | 文字规范 | Aimi |
+| 直接生成 | 文本约束 | Aimi |
 | :---: | :---: | :---: |
 | ![直接生成的章节框架与原文节选](showcase/mc6860/assets/no-skill-overview.svg) | ![描述型 Skill 的章节框架与原文节选](showcase/mc6860/assets/text-skill-overview.svg) | ![Aimi 的章节框架与原文节选](showcase/mc6860/assets/aimi-overview.svg) |
 | [完整 README ↗](showcase/mc6860/no-skill.md) | [完整 README ↗](showcase/mc6860/text-skill.md) | [完整 README ↗](showcase/mc6860/aimi.md) |
@@ -115,7 +115,7 @@ Aimi 是拥有不同职业形态的同一个角色，AIDME 是她以小护士形
 
 - [Standard Readme](https://github.com/RichardLitt/standard-readme)：文档结构参考。
 - [poteto](https://github.com/poteto)：手绘对比图的构图与表情参考。
-- [Catppuccin for Discord](https://github.com/catppuccin/discord)：本 README 的布局、配色与展示方式参考；[页尾小猫改编](https://github.com/catppuccin/catppuccin/blob/main/assets/footers/gray0_ctp_on_line.svg)，保留其 [MIT 许可](assets/catppuccin-LICENSE)。
+- [Catppuccin for Discord](https://github.com/catppuccin/discord)：本 README 的布局、配色与展示方式参考；[页尾小猫改编](https://github.com/catppuccin/catppuccin/blob/main/assets/footers/gray0_ctp_on_line.svg)，保留 [MIT 许可](assets/catppuccin-LICENSE)。
 
 &nbsp;
 
