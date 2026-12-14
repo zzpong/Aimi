@@ -5,7 +5,6 @@
   <rect width="1200" height="420" rx="28" fill="#fff8f3"/>
   <g font-family="Microsoft YaHei, PingFang SC, sans-serif" fill="#493e50">
     <text x="45" y="56" font-size="27" font-weight="700">AIDME · 从项目资料到 README</text>
-    <text x="45" y="90" font-size="17" fill="#786678">把需求、资料和图片整理为可检查的文档</text>
     <g stroke="#9d6978" stroke-width="2" fill="none" marker-end="url(#arrow)">
       <path d="M218 197H248"/><path d="M450 197H480"/><path d="M682 197H712"/><path d="M914 197H944"/>
       <path d="M1048 252V310H816V252"/>
@@ -24,6 +23,5 @@
       <text x="129" y="215">测试状态 · 内容范围</text><text x="350" y="215">代码 · 配置 · 图片</text><text x="582" y="215">outline + structure</text><text x="814" y="215">draft · 标题审阅</text><text x="1053" y="215">check → finalize</text>
       <text x="934" y="338">检查未通过 → 修改草稿</text>
     </g>
-    <text x="45" y="382" font-size="17">交付：README.md + 大纲 + 草稿 + 结构配置 + 图片</text>
   </g>
 </svg>
