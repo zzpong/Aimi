@@ -104,7 +104,7 @@ Aimi 是拥有不同职业形态的同一个角色，AIDME 是她以小护士形
 
 ## 💝 鸣谢
 
-- **@poteto**：手绘对比图的构图与表情参考。
+- [@poteto](https://github.com/poteto)：手绘对比图的构图与表情参考。
 - [Catppuccin for Discord](https://github.com/catppuccin/discord)：README 的布局、配色与展示方式参考；页尾小猫改编自 [Catppuccin](https://github.com/catppuccin/catppuccin/blob/main/assets/footers/gray0_ctp_on_line.svg)，保留其 [MIT 许可](assets/catppuccin-LICENSE)。
 - [Standard Readme](https://github.com/RichardLitt/standard-readme)：文档结构参考。
 
