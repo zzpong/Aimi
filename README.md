@@ -13,9 +13,9 @@
 
 ![Aimi · 艾米宇宙 · README 急救站](assets/aimi-banner.png)
 
-<strong>Aimi（艾米）</strong>是「艾米宇宙」的主角，以不同职业的装扮登场，每种形态都有自己的拿手技能。
+> <strong>Aimi（艾米）</strong>是「艾米宇宙」的主角，以不同职业的装扮登场，每种形态都有自己的拿手技能。
 
-现在登场的是**小护士艾米**，抱着贴有创可贴的 README，用 **AIDME** 整理安装步骤、使用说明和流程图。
+现在登场的是**小护士艾米**，怀里抱着一本贴有创可贴的 README，用 **AIDME** 技能整理安装步骤、使用说明和流程图。
 
 ## 🌸 预览
 
@@ -35,7 +35,7 @@
 
 ## 🧸 使用
 
-准备 Python 3.8 或更高版本，以及能读取项目文件、执行命令的 AI 编程助手。下面以 Codex 为例。
+准备 Python 3.8 或更高版本，以及能读取项目文件、执行命令的 AI 编程助手。下面以 Codex 为例：
 
 ### 安装 AIDME
 
@@ -81,10 +81,10 @@ fi
 在目标项目的对话中输入：
 
 ```text
-使用 $aidme 为当前项目生成中文 README，包含安装步骤、使用说明和流程图。
+使用 $aidme 为当前项目生成 README。
 ```
 
-告诉她当前版本的测试状态和希望保留的内容，她会读取项目、整理图文，并交付 `README.md`。
+告诉她当前版本的测试状态和 README 文档覆盖范围，她会读取项目、整理图文，并交付 `README.md`。
 
 ![AIDME 从项目资料到 README 的流程](assets/usage-flow.svg)
 
@@ -92,7 +92,7 @@ fi
 
 **Aimi 和 AIDME 是什么关系？**
 
-Aimi 是拥有不同职业形态的同一个角色，AIDME 是她以小护士形态使用的 README 急救技能。仓库叫 `aimi`，安装和调用时使用 `aidme`。
+Aimi 是拥有不同职业形态的同一个角色，AIDME 是她以小护士形态使用的 README 急救技能 `aidme`。
 
 **已有 README 也能用吗？**
 
@@ -104,9 +104,9 @@ Aimi 是拥有不同职业形态的同一个角色，AIDME 是她以小护士形
 
 ## 💝 鸣谢
 
-- [@poteto](https://github.com/poteto)：手绘对比图的构图与表情参考。
-- [Catppuccin for Discord](https://github.com/catppuccin/discord)：README 的布局、配色与展示方式参考；页尾小猫改编自 [Catppuccin](https://github.com/catppuccin/catppuccin/blob/main/assets/footers/gray0_ctp_on_line.svg)，保留其 [MIT 许可](assets/catppuccin-LICENSE)。
 - [Standard Readme](https://github.com/RichardLitt/standard-readme)：文档结构参考。
+- [poteto](https://github.com/poteto)：手绘对比图的构图与表情参考。
+- [Catppuccin for Discord](https://github.com/catppuccin/discord)：本 README 的布局、配色与展示方式参考；页尾小猫改编自 [Catppuccin](https://github.com/catppuccin/catppuccin/blob/main/assets/footers/gray0_ctp_on_line.svg)，保留其 [MIT 许可](assets/catppuccin-LICENSE)。
 
 &nbsp;
 
