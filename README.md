@@ -13,9 +13,9 @@
 
 ![Aimi · 艾米宇宙 · README 急救站](assets/aimi-banner.png)
 
-<strong>Aimi（艾米）</strong>是「艾米宇宙」的主角。她会换上不同职业的装束，用不同的能力陪你完成工作。每种职业对应一项能力，艾米宇宙记录着她不断拓展的职业、穿搭与故事。
+<strong>Aimi（艾米）</strong>是「艾米宇宙」的主角，以不同职业的装扮登场，每种形态都有自己的拿手技能。
 
-现在登场的是**小护士艾米**。粉色短发、爱心呆毛，怀里抱着一本贴有创可贴的 README，负责照顾项目文档。**AIDME** 就是她的 README 急救技能：读懂项目资料，整理安装步骤、使用说明和流程图，让下一位打开项目的人知道从哪里开始。
+现在登场的是**小护士艾米**，怀里抱着一本贴有创可贴的 README。她的急救技能 **AIDME**，负责把项目资料整理成清楚的安装步骤、使用说明和流程图。
 
 ## 🌸 预览
 
@@ -30,8 +30,6 @@
 <summary>🎨 README 急救站</summary>
 
 ![有艾米与没艾米的 README](assets/aimi-handdrawn.png)
-
-手绘风格插画，构图与表情参考 **@poteto**。
 
 </details>
 
@@ -109,8 +107,6 @@ Aimi 是拥有不同职业形态的同一个角色，AIDME 是她以小护士形
 - **@poteto**：手绘对比图的构图与表情参考。
 - [Catppuccin for Discord](https://github.com/catppuccin/discord)：README 的布局、配色与展示方式参考；页尾小猫改编自 [Catppuccin](https://github.com/catppuccin/catppuccin/blob/main/assets/footers/gray0_ctp_on_line.svg)，保留其 [MIT 许可](assets/catppuccin-LICENSE)。
 - [Standard Readme](https://github.com/RichardLitt/standard-readme)：文档结构参考。
-
-角色插画与横幅使用 AI 图像生成工具制作。欢迎通过 [Issues](https://github.com/zzpong/aimi/issues) 反馈问题或提出建议。
 
 &nbsp;
 
