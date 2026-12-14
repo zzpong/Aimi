@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+  <title id="title">AIDME 使用流程</title>
+  <desc id="desc">确认测试状态与内容范围，读取项目资料，生成大纲，编写图文，检查通过后导出 README；检查未通过时返回修改。</desc>
+  <defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto"><path d="M0 0L8 4L0 8" fill="none" stroke="#9d6978" stroke-width="1.5"/></marker></defs>
+  <rect width="1200" height="420" rx="28" fill="#fff8f3"/>
+  <g font-family="Microsoft YaHei, PingFang SC, sans-serif" fill="#493e50">
+    <text x="45" y="56" font-size="27" font-weight="700">AIDME · 从项目资料到 README</text>
+    <text x="45" y="90" font-size="17" fill="#786678">把需求、资料和图片整理为可检查的文档</text>
+    <g stroke="#9d6978" stroke-width="2" fill="none" marker-end="url(#arrow)">
+      <path d="M218 197H248"/><path d="M450 197H480"/><path d="M682 197H712"/><path d="M914 197H944"/>
+      <path d="M1048 252V310H816V252"/>
+    </g>
+    <g stroke="#ead7dd" stroke-width="1.5">
+      <rect x="40" y="140" width="178" height="112" rx="18" fill="#ffe4e3"/>
+      <rect x="250" y="140" width="200" height="112" rx="18" fill="#f2ecfa"/>
+      <rect x="482" y="140" width="200" height="112" rx="18" fill="#f2ecfa"/>
+      <rect x="714" y="140" width="200" height="112" rx="18" fill="#f2ecfa"/>
+      <rect x="946" y="140" width="214" height="112" rx="18" fill="#ffe4e3"/>
+    </g>
+    <g text-anchor="middle" font-size="21" font-weight="700">
+      <text x="129" y="180">确认需求</text><text x="350" y="180">读取资料</text><text x="582" y="180">生成大纲</text><text x="814" y="180">编写图文</text><text x="1053" y="180">检查与导出</text>
+    </g>
+    <g text-anchor="middle" font-size="16" fill="#786678">
+      <text x="129" y="215">测试状态 · 内容范围</text><text x="350" y="215">代码 · 配置 · 图片</text><text x="582" y="215">outline + structure</text><text x="814" y="215">draft · 标题审阅</text><text x="1053" y="215">check → finalize</text>
+      <text x="934" y="338">检查未通过 → 修改草稿</text>
+    </g>
+    <text x="45" y="382" font-size="17">交付：README.md + 大纲 + 草稿 + 结构配置 + 图片</text>
+  </g>
+</svg>

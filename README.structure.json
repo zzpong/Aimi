@@ -1,0 +1,25 @@
+{
+  "version": 2,
+  "title": "Aimi",
+  "language": "zh",
+  "modules": [
+    "banner",
+    "long-description",
+    "faq",
+    "thanks"
+  ],
+  "license": false,
+  "documentation": false,
+  "contributing": true,
+  "toc": "always",
+  "data_sections": [],
+  "content_scope": "standard",
+  "badges": {
+    "language": "Python",
+    "language_version": "3.8.10",
+    "language_evidence": "2026-12-14: README generation environment, python --version -> Python 3.8.10.",
+    "build_status": "passing",
+    "build_evidence": "2026-12-14: User confirmed the current AIDME main generation workflow passed. Project tests were not rerun.",
+    "ai": "codex"
+  }
+}
