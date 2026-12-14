@@ -8,7 +8,7 @@
 <p align="center">
   <a href="skills/aidme/SKILL.md"><img src="https://img.shields.io/badge/AIDME-v0.0.1-f2b5bd?style=for-the-badge&amp;labelColor=493e50" alt="AIDME v0.0.1" /></a>
   <a href="#安装-aidme"><img src="https://img.shields.io/badge/Python-3.8%2B-d8c8eb?style=for-the-badge&amp;labelColor=493e50" alt="Python 3.8+" /></a>
-  <a href="https://github.com/zzpong/aimi/issues"><img src="https://img.shields.io/badge/Say-Hello-f4d6ba?style=for-the-badge&amp;labelColor=493e50" alt="问题与建议" /></a>
+  <a href="https://github.com/zzpong/Aimi/issues"><img src="https://img.shields.io/badge/Say-Hello-f4d6ba?style=for-the-badge&amp;labelColor=493e50" alt="问题与建议" /></a>
 </p>
 
 ![Aimi · 艾米宇宙 · README 急救站](assets/aimi-banner.png)
@@ -42,8 +42,8 @@
 使用有仓库访问权限的 GitHub 账号克隆：
 
 ```sh
-git clone https://github.com/zzpong/aimi.git
-cd aimi
+git clone https://github.com/zzpong/Aimi.git
+cd Aimi
 ```
 
 将 `skills/aidme` 复制到个人技能目录 `~/.agents/skills/`。已有同名技能时，先备份现有版本。
