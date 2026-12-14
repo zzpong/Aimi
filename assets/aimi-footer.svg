@@ -1,9 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="120" viewBox="0 0 1000 120" role="img" aria-labelledby="title">
-  <title id="title">Aimi 爱心护士帽装饰线</title>
-  <g fill="none" stroke="#80758c" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M20 86H454M546 86H980"/>
-    <path d="M461 57Q500 29 539 57L530 86H470Z"/>
-    <path d="M468 76H532"/>
-    <path d="M500 68C494 63 487 59 490 54C493 49 499 52 500 55C501 52 507 49 510 54C513 59 506 63 500 68Z" stroke="#ce8d9b"/>
-  </g>
+<svg width="1000" height="140" viewBox="0 -9 600 84" role="img" aria-labelledby="title" version="1.1" xmlns="http://www.w3.org/2000/svg" style="stroke-linecap: round; stroke-linejoin: round; stroke-miterlimit: 1.5;">
+    <title id="title">戴着 Aimi 爱心护士帽的 Catppuccin 小猫</title>
+    <!-- Adapted from Catppuccin gray0_ctp_on_line.svg. Copyright (c) 2021 Catppuccin.
+         MIT license: catppuccin-LICENSE. Aimi nurse-cap and heart accents added by zzpong, 2026. -->
+    <path transform="matrix(1,0,0,1,92.3579,4.11772)" d="M105.809,48.397C105.809,44.506 102.473,43.931 102.473,33.503" style="fill: none; stroke: rgb(110, 108, 126); stroke-width: 1.5px;"/>
+    <path transform="matrix(1,0,0,1,92.3579,4.11772)" d="M109.397,38.324L109.397,48.321" style="fill: none; stroke: rgb(110, 108, 126); stroke-width: 1.5px;"/>
+    <path transform="matrix(1,0,0,1,92.3579,4.11772)" d="M112.883,48.152C112.883,44.717 115.053,40.554 115.053,35.084C115.053,29.613 114.393,24.795 114.216,21.81" style="fill: none; stroke: rgb(110, 108, 126); stroke-width: 1.5px;"/>
+    <path transform="matrix(1,0,0,1,92.3579,4.11772)" d="M112.951,22.241C112.951,22.241 116.335,21.976 117.504,16.695" style="fill: none; stroke: rgb(110, 108, 126); stroke-width: 1.5px;"/>
+    <path transform="matrix(1,0,0,1,92.3579,4.11772)" d="M107.788,11.843C107.788,11.843 106.369,7.434 105.169,7.434C103.969,7.434 101.87,13.187 101.87,21.862C101.87,24.103 90.181,29.985 92.659,43.571C93.057,45.751 94.053,49.908 94.053,49.924C94.053,49.94 96.571,59.453 91.184,59.453C90.063,59.453 89.526,58.833 88.405,58.833C87.285,58.833 86.381,59.598 86.381,60.591C86.381,61.584 87.491,64.025 91.446,64.025C98.593,64.025 98.865,58.038 98.865,54.158C98.865,50.278 98.829,51.479 98.829,50.844C98.829,48.717 100.601,48.284 101.259,48.043" style="fill: none; stroke: rgb(110, 108, 126); stroke-width: 1.5px;"/>
+    <ellipse transform="matrix(1.00474,-0.404483,0.370766,0.920982,85.4108,49.8267)" cx="111.892" cy="15.766" rx="1.032" ry="1.449" style="fill: rgb(47, 44, 62);"/>
+    <path transform="matrix(1,0,0,1,92.3579,4.11772)" d="M110.074,10.347C113.617,10.347 114.448,14.635 117.14,14.635" style="fill: none; stroke: rgb(110, 108, 126); stroke-width: 1.5px;"/>
+    <path transform="matrix(1,0,0,1,92.3579,4.11772)" d="M112.568,9.074C112.568,9.074 111.553,6.74 110.677,6.74C109.801,6.74 108.537,9.169 108.537,9.169" style="fill: none; stroke: rgb(110, 108, 126); stroke-width: 1.5px;"/>
+    <path transform="matrix(3.96613,0,0,5.89452,-177.012,-336.835)" d="M93.717,66.428L195.647,66.428" style="fill: none; stroke: rgb(110, 108, 126); stroke-width: 0.3px;"/>
+    <path transform="matrix(1.78906,0,0,2.78204,-166.7,-130.078)" d="M93.717,66.428L195.647,66.428" style="fill: none; stroke: rgb(110, 108, 126); stroke-width: 0.64px;"/>
+    <g transform="translate(200,11) rotate(-12)" stroke="#ce8d9b" stroke-width="1.1" fill="#fff8f3">
+        <path d="M-7 0L-9-6Q0-10 9-6L7 0Z"/>
+        <path d="M-7-1.8H7" fill="none"/>
+        <path d="M0-3C-1-4-3-5-2-6.2C-1.4-7 0-6.8 0-5.8C0-6.8 1.4-7 2-6.2C3-5 1-4 0-3Z" fill="#ce8d9b" stroke="none"/>
+    </g>
+    <path d="M205 32C203 30.5 201 29 202 27.5C203 26.2 204.5 27 205 28C205.5 27 207 26.2 208 27.5C209 29 207 30.5 205 32Z" fill="#f2b5bd"/>
 </svg>

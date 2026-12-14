@@ -107,13 +107,13 @@ Aimi 是角色，AIDME 是她的 README 功能。仓库叫 `aimi`，安装和调
 ## 💝 鸣谢
 
 - **@poteto**：手绘对比图的构图与表情参考。
-- [Catppuccin for Discord](https://github.com/catppuccin/discord)：README 的布局、配色与展示方式参考。
+- [Catppuccin for Discord](https://github.com/catppuccin/discord)：README 的布局、配色与展示方式参考；页尾小猫改编自 [Catppuccin](https://github.com/catppuccin/catppuccin/blob/main/assets/footers/gray0_ctp_on_line.svg)，保留其 [MIT 许可](assets/catppuccin-LICENSE)。
 - [Standard Readme](https://github.com/RichardLitt/standard-readme)：文档结构参考。
 
 角色插画与横幅使用 AI 图像生成工具制作。欢迎通过 [Issues](https://github.com/zzpong/aimi/issues) 反馈问题或提出建议。
 
 &nbsp;
 
-<p align="center"><img src="assets/aimi-footer.svg" alt="Aimi 爱心护士帽装饰线" /></p>
+<p align="center"><img src="assets/aimi-footer.svg" alt="戴着 Aimi 爱心护士帽的线条小猫" /></p>
 <p align="center">Copyright &copy; 2026-present <a href="https://github.com/zzpong">zzpong</a></p>
 <p align="center"><a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-b7bdf8?style=for-the-badge&amp;labelColor=363a4f" alt="License: MIT" /></a></p>
