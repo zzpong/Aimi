@@ -35,40 +35,12 @@
 
 ## ✨ Showcase
 
-同一个 MC6860 图文检索 SDK，三种生成方式。对比文字表达与章节组织，完整内容见 [showcase/](showcase/mc6860/)。
+同一项目的三份 README：章节框架与原文节选。
 
-**直接生成** · 不使用 Skill，由 Codex 自由组织内容。
-
-<details>
-<summary>展开预览 · 直接生成</summary>
-
-[查看完整 README](showcase/mc6860/no-skill.md)
-
-![直接生成：README 开头与章节预览](showcase/mc6860/assets/no-skill-preview.png)
-
-</details>
-
-**文字规范** · 使用描述型 Skill，按文字规则编写。
-
-<details>
-<summary>展开预览 · 文字规范</summary>
-
-[查看完整 README](showcase/mc6860/text-skill.md)
-
-![文字规范：README 开头与章节预览](showcase/mc6860/assets/text-skill-preview.png)
-
-</details>
-
-**Aimi** · 使用脚本骨架组织章节，结合写作规范完成表达。
-
-<details>
-<summary>展开预览 · Aimi</summary>
-
-[查看完整 README](showcase/mc6860/aimi.md)
-
-![Aimi：README 开头与章节预览](showcase/mc6860/assets/aimi-preview.png)
-
-</details>
+| 直接生成 | 文字规范 | Aimi |
+| :---: | :---: | :---: |
+| ![直接生成的章节框架与原文节选](showcase/mc6860/assets/no-skill-overview.svg) | ![描述型 Skill 的章节框架与原文节选](showcase/mc6860/assets/text-skill-overview.svg) | ![Aimi 的章节框架与原文节选](showcase/mc6860/assets/aimi-overview.svg) |
+| [完整 README ↗](showcase/mc6860/no-skill.md) | [完整 README ↗](showcase/mc6860/text-skill.md) | [完整 README ↗](showcase/mc6860/aimi.md) |
 
 ## 🧸 使用
 
