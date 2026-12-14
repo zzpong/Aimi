@@ -3,7 +3,7 @@
   Aimi · 艾米宇宙
 </h3>
 
-<p align="center">一位小护士，和她的 README 急救站。</p>
+<p align="center">同一个艾米，不同的职业与拿手好戏。</p>
 
 <p align="center">
   <a href="skills/aidme/SKILL.md"><img src="https://img.shields.io/badge/AIDME-v0.0.1-f2b5bd?style=for-the-badge&amp;labelColor=493e50" alt="AIDME v0.0.1" /></a>
@@ -13,9 +13,9 @@
 
 ![Aimi · 艾米宇宙 · README 急救站](assets/aimi-banner.png)
 
-**Aimi（艾米）**是「艾米宇宙」里的小护士。粉色短发、爱心呆毛，怀里抱着一本贴有创可贴的 README。她照顾的第一位“病人”，就是项目文档。
+<strong>Aimi（艾米）</strong>是「艾米宇宙」的主角。她会换上不同职业的装束，用不同的能力陪你完成工作。每种职业对应一项能力，艾米宇宙记录着她不断拓展的职业、穿搭与故事。
 
-**艾米宇宙**是一个多角色构想，让不同角色拥有各自的能力。**AIDME** 是 Aimi 目前的 README 功能：读懂项目资料，整理安装步骤、使用说明和流程图，让下一位打开项目的人知道从哪里开始。
+现在登场的是**小护士艾米**。粉色短发、爱心呆毛，怀里抱着一本贴有创可贴的 README，负责照顾项目文档。**AIDME** 就是她的 README 急救技能：读懂项目资料，整理安装步骤、使用说明和流程图，让下一位打开项目的人知道从哪里开始。
 
 ## 🌸 预览
 
@@ -94,7 +94,7 @@ fi
 
 **Aimi 和 AIDME 是什么关系？**
 
-Aimi 是角色，AIDME 是她的 README 功能。仓库叫 `aimi`，安装和调用时使用 `aidme`。
+Aimi 是拥有不同职业形态的同一个角色，AIDME 是她以小护士形态使用的 README 急救技能。仓库叫 `aimi`，安装和调用时使用 `aidme`。
 
 **已有 README 也能用吗？**
 
