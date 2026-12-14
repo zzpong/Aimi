@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="120" viewBox="0 0 1000 120" role="img" aria-labelledby="title">
+  <title id="title">Aimi 爱心护士帽装饰线</title>
+  <g fill="none" stroke="#80758c" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M20 86H454M546 86H980"/>
+    <path d="M461 57Q500 29 539 57L530 86H470Z"/>
+    <path d="M468 76H532"/>
+    <path d="M500 68C494 63 487 59 490 54C493 49 499 52 500 55C501 52 507 49 510 54C513 59 506 63 500 68Z" stroke="#ce8d9b"/>
+  </g>
+</svg>

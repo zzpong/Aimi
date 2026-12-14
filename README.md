@@ -112,4 +112,8 @@ Aimi 是角色，AIDME 是她的 README 功能。仓库叫 `aimi`，安装和调
 
 角色插画与横幅使用 AI 图像生成工具制作。欢迎通过 [Issues](https://github.com/zzpong/aimi/issues) 反馈问题或提出建议。
 
-<p align="center">♡ &nbsp; Aimi · 艾米宇宙 &nbsp; ♡</p>
+&nbsp;
+
+<p align="center"><img src="assets/aimi-footer.svg" alt="Aimi 爱心护士帽装饰线" /></p>
+<p align="center">Copyright &copy; 2026-present <a href="https://github.com/zzpong">zzpong</a></p>
+<p align="center"><a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-b7bdf8?style=for-the-badge&amp;labelColor=363a4f" alt="License: MIT" /></a></p>
