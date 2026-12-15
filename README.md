@@ -115,10 +115,10 @@ Aimi 是项目文档助手的名字，AIDME 是它用来生成和维护 README �
 
 - [Standard Readme](https://github.com/RichardLitt/standard-readme)：文档结构参考。
 - [poteto](https://github.com/poteto)：对比图的构图参考。
-- [Catppuccin for Discord](https://github.com/catppuccin/discord)：本 README 的布局、配色与展示方式参考；保留其 [MIT 许可](assets/catppuccin-LICENSE)。
+- [Catppuccin for Discord](https://github.com/catppuccin/discord)：本 README 的布局、配色与展示方式参考；页尾使用 [Catppuccin 原版小猫](https://github.com/catppuccin/catppuccin/blob/main/assets/footers/gray0_ctp_on_line.svg)，保留其 [MIT 许可](assets/catppuccin-LICENSE)。
 
 &nbsp;
 
-<p align="center"><img src="assets/aimi-footer.png" width="1000" alt="抱着 README 坐在淡紫色细线旁的毛绒吉祥物 Aimi" /></p>
+<p align="center"><img src="assets/catppuccin-footer.svg" alt="Catppuccin 原版线条小猫" /></p>
 <p align="center">Copyright &copy; 2026-present <a href="https://github.com/zzpong">zzpong</a></p>
 <p align="center"><a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-b7bdf8?style=for-the-badge&amp;labelColor=363a4f" alt="License: MIT" /></a></p>
