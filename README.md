@@ -37,9 +37,9 @@
 
 同一项目的三份 README：章节框架与原文节选。
 
-| 直接生成 | 文字规范 | Aimi |
+| 直接生成 | 纯文技能 | Aimi |
 | :---: | :---: | :---: |
-| ![直接生成的章节框架与原文节选](showcase/mc6860/assets/no-skill-overview.svg) | ![描述型 Skill 的章节框架与原文节选](showcase/mc6860/assets/text-skill-overview.svg) | ![Aimi 的章节框架与原文节选](showcase/mc6860/assets/aimi-overview.svg) |
+| ![直接生成的章节框架与原文节选](showcase/mc6860/assets/no-skill-overview.svg) | ![纯文技能（无脚本）的章节框架与原文节选](showcase/mc6860/assets/text-skill-overview.svg) | ![Aimi 的章节框架与原文节选](showcase/mc6860/assets/aimi-overview.svg) |
 | [完整 README ↗](showcase/mc6860/no-skill.md) | [完整 README ↗](showcase/mc6860/text-skill.md) | [完整 README ↗](showcase/mc6860/aimi.md) |
 
 ## 🧸 使用

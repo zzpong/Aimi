@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="360" height="490" viewBox="0 0 360 490" role="img" aria-labelledby="title desc">
-<title id="title">text-skill：章节框架与原文节选</title>
+<title id="title">纯文技能（无脚本）：章节框架与原文节选</title>
 <desc id="desc">目录；安装；依赖 / 编译源码；准备模型与图像 / 更新版本；使用；CLI / 接入应用；贡献。编译完成判断原文节选：只编译静态库时使用 make libs。平台路径和链接配置分别见platforms/mc6860.mk 和 Makefile。</desc>
 <rect width="360" height="490" rx="18" fill="#f5f0fa"/>
 <g font-family="Microsoft YaHei, PingFang SC, sans-serif" fill="#493e50">
