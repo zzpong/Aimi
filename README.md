@@ -1,9 +1,9 @@
 <h3 align="center">
   <img src="assets/aimi-character.png" width="120" alt="Aimi" /><br />
-  Aimi · 艾米宇宙
+  Aimi · 艾米
 </h3>
 
-<p align="center">同一个艾米，不同的职业与拿手好戏。</p>
+<p align="center">一个柔软的小助手，把项目说明整理清楚。</p>
 
 <p align="center">
   <a href="skills/aidme/SKILL.md"><img src="https://img.shields.io/badge/AIDME-v0.0.1-f2b5bd?style=for-the-badge&amp;labelColor=493e50" alt="AIDME v0.0.1" /></a>
@@ -11,23 +11,23 @@
   <a href="https://github.com/zzpong/Aimi/issues"><img src="https://img.shields.io/badge/Say-Hello-f4d6ba?style=for-the-badge&amp;labelColor=493e50" alt="问题与建议" /></a>
 </p>
 
-![Aimi · 艾米宇宙 · README 急救站](assets/aimi-banner.png)
+![Aimi · 艾米 · README 文档助手](assets/aimi-banner.png)
 
-> <strong>Aimi（艾米）</strong>是「艾米宇宙」的主角，以不同职业的装扮登场，每种形态都有自己的拿手技能。
+> <strong>Aimi（艾米）</strong>是你的项目文档小助手，帮你把代码和资料整理成清楚、好用的说明。
 
-现在登场的是**小护士艾米**，怀里抱着一本贴有创可贴的 README，用 **AIDME** 技能整理安装步骤、使用说明和流程图。
+艾米抱着一本 README，用 **AIDME** 技能整理安装步骤、使用说明和流程图。头顶的小小书页折角，是它的标记。
 
 ## 🌸 预览
 
 <details>
 <summary>🩷 认识艾米</summary>
 
-<p align="center"><img src="assets/aimi-character.png" width="360" alt="抱着 README 的小护士 Aimi" /></p>
+<p align="center"><img src="assets/aimi-character.png" width="360" alt="抱着 README、带有书页折角的毛绒吉祥物 Aimi" /></p>
 
 </details>
 
 <details open>
-<summary>🎨 README 急救站</summary>
+<summary>🎨 README 文档助手</summary>
 
 ![有艾米与没艾米的 README](assets/aimi-handdrawn.png)
 
@@ -51,7 +51,7 @@
 使用有仓库访问权限的 GitHub 账号克隆：
 
 ```sh
-git clone https://github.com/zzpong/Aimi.git
+git clone --branch formal https://github.com/zzpong/Aimi.git
 cd Aimi
 ```
 
@@ -93,7 +93,7 @@ fi
 使用 $aidme 为当前项目生成 README。
 ```
 
-告诉她当前版本的测试状态和 README 文档覆盖范围，她会读取项目、整理图文，并交付 `README.md`。
+告诉艾米当前版本的测试状态和 README 文档覆盖范围，它会读取项目、整理图文，并交付 `README.md`。
 
 ![AIDME 从项目资料到 README 的流程](assets/usage-flow.svg)
 
@@ -101,11 +101,11 @@ fi
 
 **Aimi 和 AIDME 是什么关系？**
 
-Aimi 是拥有不同职业形态的同一个角色，AIDME 是她以小护士形态使用的 README 急救技能 `aidme`。
+Aimi 是项目文档助手的名字，AIDME 是它用来生成和维护 README 的技能 `aidme`。
 
 **已有 README 也能用吗？**
 
-可以。告诉她要调整的部分，例如“使用 $aidme 更新安装步骤，保留其他内容”。
+可以。告诉艾米要调整的部分，例如“使用 $aidme 更新安装步骤，保留其他内容”。
 
 **想了解具体规则？**
 
@@ -114,11 +114,11 @@ Aimi 是拥有不同职业形态的同一个角色，AIDME 是她以小护士形
 ## 💝 鸣谢
 
 - [Standard Readme](https://github.com/RichardLitt/standard-readme)：文档结构参考。
-- [poteto](https://github.com/poteto)：手绘对比图的构图与表情参考。
-- [Catppuccin for Discord](https://github.com/catppuccin/discord)：本 README 的布局、配色与展示方式参考；[页尾小猫改编](https://github.com/catppuccin/catppuccin/blob/main/assets/footers/gray0_ctp_on_line.svg)，保留其 [MIT 许可](assets/catppuccin-LICENSE)。
+- [poteto](https://github.com/poteto)：对比图的构图参考。
+- [Catppuccin for Discord](https://github.com/catppuccin/discord)：本 README 的布局、配色与展示方式参考；保留其 [MIT 许可](assets/catppuccin-LICENSE)。
 
 &nbsp;
 
-<p align="center"><img src="assets/aimi-footer.svg" alt="戴着 Aimi 爱心护士帽的线条小猫" /></p>
+<p align="center"><img src="assets/aimi-footer.png" width="1000" alt="抱着 README 坐在淡紫色细线旁的毛绒吉祥物 Aimi" /></p>
 <p align="center">Copyright &copy; 2026-present <a href="https://github.com/zzpong">zzpong</a></p>
 <p align="center"><a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-b7bdf8?style=for-the-badge&amp;labelColor=363a4f" alt="License: MIT" /></a></p>
